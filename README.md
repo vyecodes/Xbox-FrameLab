@@ -6,6 +6,12 @@ A free, open-source, experimental browser bookmarklet for Xbox Remote Play. Fram
 
 [Download the project ZIP](https://github.com/vyecodes/Xbox-FrameLab/archive/refs/heads/main.zip) · [Support development (optional)](https://www.paypal.com/donate/?hosted_button_id=CVCF4EVYP9RYJ)
 
+## Video tutorial
+
+[![Watch the FrameLab V7 tutorial on YouTube](https://img.youtube.com/vi/Q6D-mHmYfs8/hqdefault.jpg)](https://www.youtube.com/watch?v=Q6D-mHmYfs8)
+
+[Watch the setup and gameplay demonstration on YouTube](https://www.youtube.com/watch?v=Q6D-mHmYfs8). The recording is 60 FPS; the approximately 240 FPS PC-side presentation measurements are documented in the benchmark section below.
+
 ## Why I built this
 
 I work in an office and spend much of my day in front of computer screens. Certain console games are locked to 30 FPS, and I found that the motion caused me visual discomfort and eye strain. I wanted smoother gameplay without buying expensive capture hardware or trusting a separate streaming client with my account credentials.
