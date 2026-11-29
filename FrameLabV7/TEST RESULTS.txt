@@ -1,0 +1,15 @@
+ACTUAL TESTS — headless Chromium, synthetic VP8 videos, 30 FPS motion encoded at 60 FPS.
+JavaScript syntax: node --check passed.
+640x360 source, monitor: 60.0 presented/s, 30.0 accepted samples/s, 26.0 skipped samples/s.
+640x360 filter: 60.9 presented/s, 31.0 accepted/drawn samples/s, 25.0 skipped/s.
+2560x1440 source, monitor: 59.9 presented/s, 29.9 accepted samples/s, 8.0 skipped/s.
+2560x1440 filter: 54.6 presented/s, 16.4 accepted/drawn samples/s, 0.0 skipped/s.
+These are individual approximately one-second measurement windows, not averaged
+benchmarks. The callback system can miss frames (especially under load), so
+presented FPS may exceed accepted + skipped. The 1440p filter failed the desired
+performance objective: it substantially reduced accepted frame updates.
+Both tests verified native-size canvas, pointer-events none, playback stayed
+active, filter-off restored direct video, removal cleaned up, no page errors.
+Not tested in the original synthetic environment: Edge favorite import, Windows
+launcher, live Xbox, LS integration, physical GPU/display performance.
+No claim of improved game FPS. Hardware model omitted for privacy.
